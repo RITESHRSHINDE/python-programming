@@ -1,21 +1,19 @@
-#write a code to print the set, list , tuple and dictionary.
+# Q1. Write a python program to find the factorial of a number using
+#     recursive function.
 
 
-list =["ritesh","shubham","pankaj","abhishek","abhijit"]
 
-print(list)
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
 
-tuple = (1,2,3,4,5,6,7,8,9,0)
 
-print(tuple)
+num = int(input("Enter a number: "))
 
-set = {1,"ritesh",2,"shubham",2,"abhishek"}
-
-print(set)
-
-Dict = {"id": 1,"name":"ritesh","collage":"viit"}
-
-print(Dict)
-
-for i in Dict:
-    print(i)
+if num < 0:
+    print("Factorial is not defined for negative numbers.")
+else:
+    result = factorial(num)
+    print("Factorial of", num, "is", result)
