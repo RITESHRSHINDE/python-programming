@@ -1,0 +1,14 @@
+import re 
+
+def password_validation(password):
+
+    pattern = r'^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@#$%&]).{8,}$'
+
+    if re.match(pattern,password):
+        print("Valid password")
+    else:
+        print("!!!Invalid Password")
+
+password = input("Enter your password : ")
+password_validation(password)
+
