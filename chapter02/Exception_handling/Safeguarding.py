@@ -1,15 +1,15 @@
 #creating file named data2.txt------->
 
 
-# try:
-#     with open("data2.txt", "x") as file:
-#          file.write("hello! learning python file handling.")
+try:
+    with open("data3.txt", "x") as file:
+        file.write("hello! learning python file handling.")
 
 
-#     print("file created and data saved successfully!")     
+    print("file created and data saved successfully!")     
 
-# except FileExistsError:
-#      print("file exists!!!!!!!")
+except FileExistsError:
+     print("file exists!!!!!!!")
 
 # ]--------------------------------------------
 
@@ -29,8 +29,8 @@
 
 # read the file 
 
-file = open("data.txt","r+")
+# file = open("data.txt","r+")
 
-c = file.read()
-# file.write("\n viit baramati")
-print(c)
+# c = file.read()
+# # file.write("\n viit baramati")
+# print(c)
