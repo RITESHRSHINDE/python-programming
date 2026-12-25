@@ -15,7 +15,6 @@ dict = {
 
 # # to print both keys and values
 # print("\n----> prints both key and value")
-
 # for i in dict.items():
 #     print(i)
 
@@ -29,6 +28,6 @@ dict = {
 # print(dict.get("city"))
 dict["age"] = 21
 print(dict)
-dict.pop("age")
-dict.clear()
+dict.pop("name")
+dict["name"] = "Ritesh"
 print(dict)

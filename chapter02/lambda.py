@@ -25,7 +25,7 @@ mul = lambda a,b,c: a*b*c
 print(mul(1,34,6))
 
 div = lambda d,e,f: d/e/f
-print(div(23,4,5))
+print(div(23,4,50))
 
 # ====> Lambda with built-in function 
 
