@@ -3,9 +3,10 @@ class university:
      collage = 'viit baramati' # class viriable
 
      @classmethod
-     def change(cls,name):
-        cls.name = name
+     def change(self,name):
+        self.collage = name
 
 university.change("vidya pratishthan Baramati")
 
 print(university.collage)
+# print(university.name)
