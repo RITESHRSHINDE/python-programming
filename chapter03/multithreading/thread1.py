@@ -7,7 +7,7 @@ def task1():
         print(square)
 
 def task2():
-    time.sleep(0.1)
+    
     for i in range(n):
         cube = i*i*i
         print(cube)

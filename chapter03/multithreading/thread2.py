@@ -1,7 +1,7 @@
 import threading,time
 
 counter =0
-lock = threading.Semaphore()
+lock = threading.Lock()
 
 def increament():
     global counter

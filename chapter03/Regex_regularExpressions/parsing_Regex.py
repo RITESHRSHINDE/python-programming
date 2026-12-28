@@ -20,7 +20,9 @@ while True:
     break
 
 # output---->
-# hii my name is ritesh i am mca student and currently learnibig python my email is ritesh234@gmail.#com and my brothers emailis shailesh123@gmail.com my brother is civil engrnnerin a green design #company as a designer his phone number is 8379080000 and my mo.no is 7517262300.
+# hii my name is ritesh i am mca student and currently learning 
+# python my email is ritesh234@gmail.#com and my brothers emailis shailesh123@gmail.com my brother is civil engrnnerin a green design 
+# #company as a designer his phone number is 8379080000 and my mo.no is 7517262300.
 
 
 # emails ['ritesh234@gmail.com', 'shailesh123@gmail.com']

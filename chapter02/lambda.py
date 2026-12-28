@@ -1,5 +1,6 @@
-
-# Using Lambda function it is easy to calculat small calculations
+# Using Lambda function it is easy to calculat small calculation
+# lambda function is a anonymous function --> a function without a function without name 
+# with only one expression and multiple parameters
 #--------> Lambda function using single parameter
 
 # Example square of number

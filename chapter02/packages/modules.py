@@ -1,6 +1,6 @@
 # Module
 
-# A modeule is simply a python file(.py) that
+# A module is simply a python file(.py) that
 #  contain function, classes, and variables.
 # means modules also contains reusable block of code
 

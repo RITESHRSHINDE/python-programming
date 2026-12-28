@@ -9,5 +9,5 @@ try:
 
     print("eligible to vote.")
 
-except ageError as e:
-    print("Error",e)
+except Exception as e:
+    print("Error!!!!!!!!!!!!!!!!",e)
